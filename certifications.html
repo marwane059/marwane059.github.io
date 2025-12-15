@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certifications - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Styles spécifiques pour la grille d'images */
+    .modules-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+        margin-top: 20px;
+    }
+    .module-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px var(--shadow-color);
+        transition: transform 0.3s;
+    }
+    .module-image img:hover {
+        transform: scale(1.02);
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="sidebar">
+    <div class="profile">
+      <h2>Marwane EL AMMARI</h2>
+      <div class="social-links">
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html"><span class="icon">🏠</span> Accueil</a></li>
+        <li><a href="projets.html"><span class="icon">💻</span> Projets</a></li>
+        <li><a href="competences.html"><span class="icon">🛠️</span> Compétences</a></li>
+        <li><a href="certifications.html" class="active"><span class="icon">📜</span> Certifications</a></li>
+        <li><a href="veille.html"><span class="icon">💡</span> Veille</a></li>
+        <li><a href="documents.html"><span class="icon">📁</span> Documents</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-footer">
+      <p>&copy; 2025 - Designed by Marwane EL AMMARI</p>
+      <p>Tous droits réservés</p>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <section class="content-section">
+      <h2>Résultats des Modules de Sécurité (SSI)</h2>
+      
+      <p>Aperçu de mes performances aux modules de sensibilisation à la Sécurité des Systèmes d'Information :</p>
+      
+      <div class="modules-grid">
+          <div class="module-image">
+              <img src="module1.png" alt="Résultats Module 1 : Panorama de la SSI">
+          </div>
+          <div class="module-image">
+              <img src="unites1_2.png" alt="Résultats Unités 1 et 2">
+          </div>
+          <div class="module-image">
+              <img src="unites3_4.png" alt="Résultats Unités 3 et 4">
+          </div>
+          <div class="module-image">
+              <img src="unite5.png" alt="Résultats Unité 5 : Les règles d'or de la sécurité">
+          </div>
+      </div>
+      
+    </section>
+  </div>
+
+  <a href="mailto:marwane.elammari@gastonberger.fr?subject=Contact%20via%20Portfolio" class="btn floating-contact-btn">
+    <span class="icon">📧</span> Me Contacter
+  </a>
+
+</body>
+</html>
